@@ -1,0 +1,228 @@
+:root {
+  --primary: #030b1e17;
+  --primary-dark: #e05555;
+  --secondary: #6858ff;
+  --dark: #2e2e2e;
+  --light: #f8f8f8;
+  --gray: #777777;
+}
+
+/* Định dạng tổng thể */
+body {
+  margin: 0;
+  background-color: #f4fff4;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  background-color: #05a30d;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 1000;
+  letter-spacing: -0.5px;
+  margin: 20px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.2s;
+  position: relative;
+}
+
+nav a:hover {
+  color: var(--primary);
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary);
+  transition: width 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+/* Tiêu đề */
+h1,
+h2 {
+  color: #11d81b;
+}
+
+/* DANH SÁCH GIỐNG */
+.intro {
+  padding: 30px;
+  text-align: center;
+}
+
+.plants {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #43a047;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #2e7d32;
+}
+
+/* LỢI ÍCH */
+.benefits {
+  background-color: #e8f5e9;
+  padding: 30px;
+}
+
+.benefits ul {
+  list-style-type: square;
+  max-width: 600px;
+  margin: auto;
+  text-align: left;
+}
+
+/* MUA GIỐNG TRỰC TUYẾN */
+.buy {
+  text-align: center;
+  padding: 30px;
+}
+
+.order-form {
+  display: inline-block;
+  text-align: left;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+.order-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.order-form input,
+.order-form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 30px;
+}
+/* === TRANG CHI TIẾT GIỐNG === */
+.detail {
+  padding: 30px;
+  text-align: center;
+}
+
+.detail-img {
+  width: 400px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.steps {
+  text-align: left;
+  max-width: 200px;
+  margin: 10px auto;
+  list-style-type: circle;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.gallery img {
+  width: 180px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* === TRANG BLOG === */
+.blog {
+  padding: 30px;
+  background-color: #f1fff1;
+}
+
+.post {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+  color: #2e7d32;
+}
+
+blockquote {
+  font-style: italic;
+  color: #555;
+  border-left: 4px solid #4caf50;
+  padding-left: 10px;
+  margin: 10px 0;
+}
